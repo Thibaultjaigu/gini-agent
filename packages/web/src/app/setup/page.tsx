@@ -16,8 +16,8 @@ import { ProviderPicker } from "@/components/ProviderPicker";
 // for `managed` (a platform-hosted deployment provisions the provider, so
 // this page has nothing to offer; see ADR managed-deployment-mode.md).
 // Otherwise we render the shared ProviderPicker, which offers the full
-// provider catalog (OpenAI, Codex, Anthropic, Bedrock, OpenRouter, DeepSeek,
-// Azure, Local) and POSTs the choice to /api/setup/provider — the same
+// provider catalog (OpenAI, Codex, Anthropic, Bedrock, OpenRouter, Requesty,
+// DeepSeek, Azure, Local) and POSTs the choice to /api/setup/provider — the same
 // surface Settings → Add provider uses.
 
 type SetupStatus = {

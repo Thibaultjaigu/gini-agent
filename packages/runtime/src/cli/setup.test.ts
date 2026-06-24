@@ -663,9 +663,9 @@ describe("gini setup interactive picker (scripted IO)", () => {
     }
   }
 
-  test("picker offers all eight providers in display order", () => {
+  test("picker offers all nine providers in display order", () => {
     expect(__testing.PROVIDERS.map((p) => p.id)).toEqual([
-      "openai", "codex", "anthropic", "bedrock", "azure", "openrouter", "deepseek", "local"
+      "openai", "codex", "anthropic", "bedrock", "azure", "openrouter", "requesty", "deepseek", "local"
     ]);
   });
 
